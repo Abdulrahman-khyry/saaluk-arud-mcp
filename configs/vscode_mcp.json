@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "saaluk-arud-mcp": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${workspaceFolder}/server/saaluk_arud_mcp.py"],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

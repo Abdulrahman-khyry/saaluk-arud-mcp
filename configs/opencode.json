@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "saaluk-arud-mcp": {
+        "type": "local",
+        "command": [
+          "python",
+          "/ABSOLUTE/ABSOLUTE/PATH/TO/saaluk-arud-mcp/server/saaluk_arud_mcp.py"
+        ],
+        "environment": {
+          "PYTHONUTF8": "1"
+        },
+        "enabled": true
+      }
+    }
+  },
+  "instructions": [
+    "/ABSOLUTE/ABSOLUTE/PATH/TO/saaluk-arud-mcp/rules/AGENTS.md"
+  ]
+}
